@@ -1,0 +1,75 @@
+/* Theme tokens measured from the original capture (colours, type scale, radii, shadows). */
+:root {
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+
+  /* greys */
+  --gray-0: #ffffff;
+  --gray-50: #fafafa;
+  --gray-100: #f6f6f6;
+  --gray-200: #f3f3f3;
+  --gray-300: #eeeeee;
+  --gray-400: #e0e0e0;
+  --gray-500: #d6d6d6;
+  --gray-600: #bdbdbd;
+  --gray-700: #8e8e8e;
+  --gray-800: #616161;
+  --gray-900: #3a3a3a;
+  --gray-950: #1b1b1b;
+
+  /* brand */
+  --blue-50: #ebf5ff;
+  --blue-500: #4d98ff;
+  --blue-700: #4777de;
+  --ocean-100: #e3eaf6;
+  --ocean-900: #213567;
+  --slate-50: #f3f5f9;
+  --slate-100: #ebeef4;
+  --graphic-blue: #32a3fb;
+
+  --text-default: var(--gray-950);
+  --text-neutral-strong: var(--gray-700);
+  --text-neutral-stronger: var(--gray-800);
+  --text-primary: var(--blue-700);
+
+  /* page colours */
+  --home-intro: #5285ee;
+  --home-hiclass: #82abff;
+  --home-chip: #5d90fa;
+  --home-chip-hover: #4a7de8;
+  --home-chip-idle: #bdd3ff;
+  --home-review: #405070;
+  --home-more: #1e335f;
+
+  /* type scale */
+  --fs-d2: 12px;
+  --fs-d1: 13px;
+  --fs-b3: 14px;
+  --fs-b2: 15px;
+  --fs-b1: 16px;
+  --fs-h4: 17px;
+  --fs-h3: 18px;
+  --fs-h2: 20px;
+  --fs-h1: 24px;
+  --fs-t2: 24px;
+  --fs-t1: 28px;
+
+  /* radii */
+  --r-sm: 10px;
+  --r-plan: 21px;
+  --r-card: 30px;
+  --r-pill: 54px;
+
+  /* shadows */
+  --shadow-card: 15px 29px 46px 1px rgba(7, 18, 43, 0.1);
+  --shadow-card-soft: 15px 29px 46px 1px rgba(7, 18, 43, 0.08);
+  --shadow-phone: 10px 17px 40px 0 rgba(7, 18, 43, 0.3);
+  --shadow-phone-dark: 10px 17px 40px 0 rgba(7, 18, 43, 0.55);
+
+  /* content widths */
+  --w-tabs: 1260px;
+  --w-content: 1240px;
+  --w-footer: 1200px;
+  --w-plan: 573px;
+  --w-more: 508px;
+  --w-school: 1248px;
+}

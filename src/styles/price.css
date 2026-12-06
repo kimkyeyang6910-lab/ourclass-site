@@ -1,0 +1,70 @@
+.pp-top { background: #fff; border-bottom: 1px solid var(--gray-300); box-shadow: 0 1px 4px rgba(0, 0, 0, .03); }
+.pp-top__inner { max-width: var(--w-content); margin: 0 auto; padding: 6px 20px 0; height: 65px; }
+.pp-logo { display: inline-block; vertical-align: top; height: 46px; width: 100px; font-size: 16px; }
+.pp-logo a { display: block; width: 100%; height: 100%; }
+.pp-logo svg { width: 100%; height: 100%; }
+
+.pp-page { padding: 54px 40px 103px; }
+.pp-head { text-align: center; }
+.pp-head h2 { margin-bottom: 16px; font-size: 36px; line-height: 1.5; font-weight: 600; color: var(--text-default); }
+.pp-head p { font-size: var(--fs-b1); line-height: 1.6; color: var(--text-default); }
+@media (max-width: 993px) { .pp-head h2 { font-size: 30px; } }
+
+.pp-main { margin: 48px auto 0; display: flex; max-width: 1040px; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 32px; }
+@media (max-width: 993px) { .pp-main { gap: 16px; flex-direction: column; align-items: center; } }
+
+.pp-card { width: 398px; display: flex; flex-direction: column; border: 1px solid var(--gray-400); border-radius: 8px; background: #fff; overflow: hidden; }
+.pp-card--org { border: 2px solid var(--blue-500); }
+@media (max-width: 660px) { .pp-card { width: 100%; } }
+
+.pp-card__top { display: flex; flex-direction: column; min-height: 282px; padding: 32px 20px 20px 14px; color: #fff; }
+.pp-card--free .pp-card__top { background: linear-gradient(#8549fe, #5f46e2); }
+.pp-card--org .pp-card__top { background: linear-gradient(#36a6f6, #5590f3); min-height: 283px; padding-left: 13px; }
+.pp-card__text { padding-left: 12px; }
+.pp-card__name { margin-bottom: 8px; font-size: var(--fs-t2); line-height: 1.36; font-weight: 700; letter-spacing: -0.5px; }
+.pp-card__text h4 { margin-bottom: 4px; font-size: var(--fs-h3); line-height: 1.44; font-weight: 500; letter-spacing: -0.5px; }
+.pp-card__price { font-size: var(--fs-t1); line-height: 1.36; font-weight: 700; letter-spacing: -0.5px; }
+.pp-card__text small { display: block; margin-top: 4px; font-size: var(--fs-d1); color: #abd8f5; }
+
+.pp-btn { display: flex; align-items: center; justify-content: center; width: 100%; height: 48px; border-radius: 4px; font-size: var(--fs-b1); color: #fff; border: 1px solid transparent; transition: filter .15s; }
+.pp-btn:hover { filter: brightness(1.08); }
+.pp-card__top .pp-btn { margin-top: auto; }
+.pp-btn--free { background: #392387; }
+.pp-btn--org { background: #234d9f; }
+.pp-btn--fill { background: var(--blue-500); border-radius: 8px; }
+.pp-btn--outline { background: #fff; border-color: var(--blue-700); color: var(--blue-700); border-radius: 8px; }
+.pp-btn--outline:hover { filter: none; background: color-mix(in srgb, var(--blue-700) 8%, #fff); }
+
+.pp-card__body { flex: 1; padding: 30px 24px 0; }
+.pp-group + .pp-group { margin-top: 40px; }
+.pp-group h5 { padding-left: 6px; margin: 0 0 8px; font-size: var(--fs-b1); line-height: 24px; font-weight: 700; color: var(--text-default); }
+.pp-group h5.is-accent { color: var(--blue-500); }
+.pp-group ul { display: grid; gap: 9px; }
+.pp-group li { display: flex; align-items: flex-start; gap: 6px; font-size: var(--fs-b1); line-height: 24px; color: var(--text-default); }
+.pp-check { flex-shrink: 0; color: #22b35e; padding: 4px; }
+.pp-box { margin: 46px -4px 0; padding: 20px 12px; border-radius: 8px; background: var(--gray-50); }
+.pp-box .pp-group h5 { padding-left: 1px; }
+
+.pp-card__foot { display: grid; gap: 8px; align-content: start; min-height: 140px; padding: 21px 20px 36px 12px; }
+.pp-card--free .pp-card__foot { padding-top: 0; }
+.pp-card--org .pp-card__foot { padding: 21px 22px 36px 12px; }
+
+@media (max-width: 767px) {
+  .pp-page { padding: 8px 24px 80px; }
+  .pp-head h2 { font-size: 24px; }
+  .pp-head p { font-size: var(--fs-b2); }
+  .pp-main { margin-top: 32px; }
+}
+@media (max-width: 660px) {
+  .pp-card__top, .pp-card--org .pp-card__top { min-height: 0; }
+  .pp-card__top, .pp-card--org .pp-card__top { padding-top: 26px; }
+  .pp-card__top .pp-btn { margin-top: 24px; }
+  .pp-group li { word-break: break-all; }
+  .pp-card__foot { min-height: 0; padding-bottom: 30px; }
+  .pp-card--free .pp-card__foot { padding-top: 22px; }
+}
+@media (max-width: 660px) {
+  .pp-card__name { font-size: 20px; }
+  .pp-card__price { font-size: var(--fs-h1); }
+  .pp-card__text h4 { font-size: var(--fs-b2); }
+}
